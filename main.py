@@ -197,8 +197,8 @@ def forecast(snapshot):
 
 
 def main():
-    in_dir = "/input"
-    out_dir = "/output"
+    in_dir = os.environ.get("MAKEFUN_INPUT_DIR", "/input")
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     case_id = None
     data = None
     try:
